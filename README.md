@@ -15,15 +15,11 @@ I'm an **AI Research Engineer** building intelligent systems for **Arabic histor
 ## 🚀 All Projects
 
 ### 🧩 Multi-Agent OCR for Kalima · *In Progress*
-![Multi-Agent OCR](images/multi-agent.svg)
-
 Full-page models can miss marginalia and small text regions in complex manuscript layouts. This system coordinates agents and tools to address that.
 
 **Technologies:** CrewAI, Vision-Language Models, Agent Orchestration, Tool Calling
 
 ### 📜 AraManuscript-VL · *Completed*
-![AraManuscript-VL](images/aramanuscript.svg)
-
 A fine-tuned model for recognizing historical Arabic manuscripts across diverse handwriting styles, orthographic conventions and document quality.
 
 **Technologies:** Qwen2.5-VL-3B-Instruct, LoRA via PEFT (r=128, α=256), Hugging Face Transformers, Seq2SeqTrainer
@@ -31,22 +27,16 @@ A fine-tuned model for recognizing historical Arabic manuscripts across diverse 
 🔗 [Hugging Face](https://huggingface.co/Belgacem123)
 
 ### 🔤 Word-Level Manuscript Dataset · *Completed*
-![Word-Level Dataset](images/word-dataset.svg)
-
 Localized word images with transcriptions, built from around 10 collections including Muharaf, Kalima, Rasam and Baybars.
 
 **Technologies:** YOLO line and word detection, CVAT
 
 ### 📄 Paragraph-Level Manuscript Dataset · *Completed*
-![Paragraph-Level Dataset](images/paragraph-dataset.svg)
-
 Paragraph examples that bridge line-level and full-page recognition.
 
 **Sources and tools:** Rasm, Muharaf, Madinah, YOLO line detection
 
 ### 📰 Multimodal Summarization Platform · *Completed*
-![Multimodal Summarization](images/summarization.svg)
-
 Multilingual summarization of news from articles, websites, TV and radio, without task-specific fine-tuning.
 
 **Technologies:** Llama via Ollama, Few-Shot Prompting, Example-Guided Rewriting
@@ -54,15 +44,11 @@ Multilingual summarization of news from articles, websites, TV and radio, withou
 🔗 [Repository](https://github.com/khawlabel/pfe_summarization) · [Publication](https://doi.org/10.1109/AICCSA66935.2025.11315376)
 
 ### 💬 IT Support RAG Chatbot · *Completed*
-![IT Support RAG Chatbot](images/rag-chatbot.svg)
-
 A chatbot that helps users find products, prices and references in large IT catalogues.
 
 **Technologies:** LLMs, LangChain, RAG, Prompt Engineering, Thinking Mode
 
 ### 🔎 IT Product Finder · *Prototype*
-![IT Product Finder](images/product-finder.svg)
-
 A proof of concept showing that RAG can match products to requirements automatically.
 
 **Technologies:** RAG, Text Embeddings, Semantic Similarity Search
